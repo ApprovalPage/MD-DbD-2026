@@ -624,8 +624,8 @@ if (reversed == null) { reversed = false; }
 
 	// HEADb_blocker
 	this.shape_1 = new cjs.Shape();
-	this.shape_1.graphics.f("#FFFFFF").s().p("A27VsMAAAgrXMAt3AAAMAAAArXg");
-	this.shape_1.setTransform(147.325,124.825);
+	this.shape_1.graphics.f("#D8E659").s().p("EggTAVsMAAAgrXMBAnAAAMAAAArXg");
+	this.shape_1.setTransform(207.325,124.825);
 
 	this.timeline.addTween(cjs.Tween.get(this.shape_1).to({_off:true},121).wait(132));
 
